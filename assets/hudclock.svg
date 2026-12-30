@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>HudClock</title>
+  <defs>
+    <linearGradient id="case" x2="0.35" y2="1">
+      <stop stop-color="#303c49"/>
+      <stop offset=".52" stop-color="#1b2029"/>
+      <stop offset="1" stop-color="#10141c"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#536370"/>
+      <stop offset="1" stop-color="#202730"/>
+    </linearGradient>
+    <linearGradient id="dial" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#9cffe0"/>
+      <stop offset=".48" stop-color="#59e3bc"/>
+      <stop offset="1" stop-color="#24bfae"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#case)" stroke="url(#edge)" stroke-width="2"
+        d="M83 5h90c56 0 78 22 78 78v90c0 56-22 78-78 78H83c-56 0-78-22-78-78V83C5 27 27 5 83 5Z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="url(#dial)" stroke-width="20" d="M208.5 104A84 84 0 1 1 152 47.5"/>
+    <path stroke="#738697" stroke-width="7" d="M128 67v6 M189 128h-6 M128 189v-6 M67 128h6"/>
+    <path stroke="#f2f6fc" stroke-width="19" stroke-linejoin="round" d="M93 106 128 128 166 90"/>
+  </g>
+  <circle cx="187.4" cy="68.6" r="12" fill="#74f5ca"/>
+</svg>
